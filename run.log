@@ -1,0 +1,9 @@
+2026-07-02 23:14:38 | INFO | Job start
+2026-07-02 23:14:38 | INFO | Config loaded + validated: seed=42 window=5 version=v1
+2026-07-02 23:14:38 | INFO | Random seed set: 42
+2026-07-02 23:14:38 | INFO | Detected quoted-whole-row CSV format; re-parsing with outer quotes stripped
+2026-07-02 23:14:38 | INFO | Rows loaded: 10000
+2026-07-02 23:14:38 | INFO | Computing rolling mean (window=5) on 'close'
+2026-07-02 23:14:38 | INFO | Generating binary signal (close > rolling_mean)
+2026-07-02 23:14:38 | INFO | Metrics summary: rows_processed=10000 signal_rate=0.4991 latency_ms=21
+2026-07-02 23:14:38 | INFO | Job end | status=success
